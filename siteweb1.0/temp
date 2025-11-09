@@ -1,0 +1,9 @@
+@index.php|L:161
+    <div id="repas">
+        <a href="commande.php?<?php echo $ligne['photo'];?>"></a>
+        <a href="commande.php"><img src="<?php echo $linge['photo'] ?>" /></a><br />
+        <p>numéro:<?php echo $linge['id'] ?></br></p>
+        <?php echo $linge['titre'] ?><br />
+        <?php echo $linge['content'] ?><br />
+        <p>prix:<?php echo $linge['prix'] ?></p><br />
+    </div>
